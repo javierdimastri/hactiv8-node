@@ -1,0 +1,6 @@
+.env
+/node_modules
+/hactiv8
+/.antigravitycli
+.DS_Store
+package-lock.json
